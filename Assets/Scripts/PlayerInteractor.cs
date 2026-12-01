@@ -13,6 +13,7 @@ public class PlayerInteractor : MonoBehaviour
     private void OnEnable()
     {
         _interactAction.action.performed += OnInteractPerformed;
+        _interactAction.action.Enable();
     }
 
     private void OnDisable()
@@ -22,6 +23,8 @@ public class PlayerInteractor : MonoBehaviour
 
     private void OnInteractPerformed(InputAction.CallbackContext context)
     {
+        Debug.Log("input received");
+
         Transform cameraTransform = Camera.main.transform;
         bool hitSomething = Physics.Raycast(
             cameraTransform.position,
@@ -29,6 +32,7 @@ public class PlayerInteractor : MonoBehaviour
             out RaycastHit hit,
             _reachDistance
         );
+
 
         if (!hitSomething)
         {

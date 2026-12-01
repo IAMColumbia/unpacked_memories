@@ -22,7 +22,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         Vector2 moveInput = _moveAction.action.ReadValue<Vector2>();
-        Debug.Log($"X={moveInput.x}, Y={moveInput.y}");
+        //Debug.Log($"X={moveInput.x}, Y={moveInput.y}");
 
         Vector3 forward = Camera.main.transform.forward;
         Vector3 right = Camera.main.transform.right;

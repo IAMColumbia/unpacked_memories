@@ -26,3 +26,25 @@ First person adventure game.
 - Narrative plot / story
 - Map
 - Inventory
+
+# Assets
+[Fence](https://assetstore.unity.com/packages/3d/props/exterior/survival-village-props-free-59280#description)
+[Guns](https://assetstore.unity.com/packages/3d/props/guns/low-poly-weapons-vol-1-151980)
+[bedroom Furniture](https://assetstore.unity.com/packages/3d/props/furniture/pack-gesta-furniture-1-28237)
+[Locker](https://assetstore.unity.com/packages/3d/props/locker-56405)
+[Boxes](https://assetstore.unity.com/packages/3d/props/industrial/boxes-63740)
+[Cabinets and shelves](https://assetstore.unity.com/packages/3d/props/industrial/industrial-cabinets-and-shelves-lite-56126)
+[Storage shelves](https://assetstore.unity.com/packages/3d/environments/urban/low-poly-storage-pack-101732)
+[Laptop](https://assetstore.unity.com/packages/3d/props/electronics/free-laptop-90315)
+[Living room Furniture](https://assetstore.unity.com/packages/3d/props/interior/office-pack-free-258600)
+[Living room Furniture v2](https://assetstore.unity.com/packages/3d/environments/apartment-kit-124055)
+[Car](https://assetstore.unity.com/packages/3d/environments/polygon-starter-pack-art-by-synty-156819)
+[Military equipment](https://assetstore.unity.com/packages/3d/environments/military-free-low-poly-3d-models-pack-260358#reviews)
+[Playground Equipment](https://assetstore.unity.com/packages/3d/environments/playground-low-poly-191533)
+
+
+[House](https://assetstore.unity.com/packages/3d/environments/urban/modular-abandoned-slaughterhouse-lite-58082)
+[House](https://assetstore.unity.com/packages/3d/environments/urban/furnished-cabin-71426)
+[Old Furniture](https://assetstore.unity.com/packages/3d/environments/stylized-house-interior-224331)
+[Neighbor house](https://assetstore.unity.com/packages/3d/environments/the-wood-cabin-67759)
+[Neighbor house abandoned](https://assetstore.unity.com/packages/3d/environments/urban/the-shed-10303)
